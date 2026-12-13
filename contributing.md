@@ -187,6 +187,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Tale of Immortal · Updated 2026-12-12 · Shared under the MIT License*
+*Tale of Immortal · Updated 2026-12-13 · Shared under the MIT License*
 
-<!-- rev 2026-12-12 -->
+<!-- rev 2026-12-13 -->
